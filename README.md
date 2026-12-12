@@ -11,6 +11,10 @@ English UI Â· cards and signatures in **6 languages** (EN, ES, TR, PT, FR, ZH) Â
 
 <p align="center"><em>A real signature running in production: animated profile, tracked buttons, trade-fair calendar and holiday notice, all updated from one admin panel.</em></p>
 
+<p align="center"><img src="docs/card-tour.gif" alt="Walkthrough of the digital business card: contact buttons, company details, org chart and QR sharing" width="336"></p>
+
+<p align="center"><em>The digital card the signature links to: save-to-contacts, WhatsApp, call, org chart and QR sharing.</em></p>
+
 <details><summary>More views (sample data)</summary>
 
 | Signature templates | Digital card (EN) | Digital card (ZH) | Team page |
