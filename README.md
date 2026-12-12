@@ -5,11 +5,20 @@ No build step, no dependencies, ~90 KB of code. Runs on the Cloudflare free tier
 
 📖 **Full step-by-step install guide with screenshots: [aipuerto.com/dynamic-signature](https://aipuerto.com/dynamic-signature/)** (EN, ES, TR, PT, FR, ZH)
 
-English UI · cards and signatures in **6 languages** (EN, ES, TR, PT, FR, ZH) · MIT licensed · All demo data (company, people, phones, fairs, avatars, video) is fictional.
+English UI · cards and signatures in **6 languages** (EN, ES, TR, PT, FR, ZH) · MIT licensed · The signature below is a real one; the seed data in the code (company, people, phones, fairs, avatars, video) is fictional.
+
+<p align="center"><img src="docs/real-signature.gif" alt="A real email signature built with Dynamic Signature: waving profile GIF, contact details, buttons, trade-fair calendar and holiday notice" width="752"></p>
+
+<p align="center"><em>A real signature running in production: animated profile, tracked buttons, trade-fair calendar and holiday notice, all updated from one admin panel.</em></p>
+
+<details><summary>More views (sample data)</summary>
 
 | Signature templates | Digital card (EN) | Digital card (ZH) | Team page |
 |---|---|---|---|
 | ![Signatures](docs/sig-classic.png) | <img src="docs/card-mobile.png" width="200"> | <img src="docs/card-mobile-zh.png" width="200"> | ![Team](docs/team-page.png) |
+
+
+</details>
 
 ![Signature design studio](docs/admin-studio.png)
 
